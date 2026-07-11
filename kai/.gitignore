@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+finance.json
+kai.log
+.vscode/
+.DS_Store
